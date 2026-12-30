@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "2.0",
- "apkUrl": "https://github.com/BassoutaApp/Noor-Walls/releases/download/v2.0/noor-walls-v2.0.apk",
- "notes": "خلفيات نور 2.0: Wallhaven API بلا مفتاح (محتوى آمن عمودي)، شبكة Masonry، بحث وفلترة لون، معاينة ملء الشاشة ومحاكاة قفل، قص قبل التعيين، مفضلة أوفلاين، كاش وتحميل لانهائي، ومكتبة محلية مرخّصة 118 خلفية."
+  "versionCode": 9,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/BassoutaApp/Noor-Walls/releases/download/v2.1/noor-walls-v2.1.apk",
+  "notes": "خلفيات نور 2.1: قائمة سفلية عصرية، وقسم مبرمج التطبيق Touaitia Bassouta بروابط Instagram/Facebook فقط. غير مختبرة على جهاز."
 }
